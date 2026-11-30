@@ -1,7 +1,7 @@
 {
   "schema": "kyokai-public-audit-performance-diagnostics-v1",
-  "generatedAt": "2026-11-23T02:03:50.328Z",
-  "performanceGeneratedAt": "2026-11-23T02:03:47.628Z",
+  "generatedAt": "2026-11-30T03:01:28.562Z",
+  "performanceGeneratedAt": "2026-11-30T03:01:24.959Z",
   "breached": false,
   "selfTest": false,
   "limits": {
