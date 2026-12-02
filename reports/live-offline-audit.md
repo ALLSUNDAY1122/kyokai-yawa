@@ -1,6 +1,6 @@
 # 境界夜話 本番Service Worker・オフライン監査
 
-- 実行日時: 2026-12-01T08:31:15.938Z
+- 実行日時: 2026-12-02T15:06:27.258Z
 - 通常HTML確認: 49ページ
 - 404確認: 1ページ
 - オフライン関連資産: 4件
@@ -21,7 +21,7 @@
 
 | 対象 | HTTP | Content-Type | 応答 |
 |---|---:|---|---:|
-| service-worker.js | 200 | application/javascript; charset=utf-8 | 161ms |
-| offline.html | 200 | text/html; charset=utf-8 | 156ms |
-| data/sw-register.js | 200 | application/javascript; charset=utf-8 | 4ms |
-| manifest.webmanifest | 200 | application/manifest+json; charset=utf-8 | 4ms |
+| service-worker.js | 200 | application/javascript; charset=utf-8 | 150ms |
+| offline.html | 200 | text/html; charset=utf-8 | 61ms |
+| data/sw-register.js | 200 | application/javascript; charset=utf-8 | 17ms |
+| manifest.webmanifest | 200 | application/manifest+json; charset=utf-8 | 16ms |
