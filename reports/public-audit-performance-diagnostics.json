@@ -1,19 +1,364 @@
 {
   "schema": "kyokai-public-audit-performance-diagnostics-v1",
-  "generatedAt": "2026-12-07T02:56:40.576Z",
-  "performanceGeneratedAt": "2026-12-07T02:56:35.867Z",
-  "breached": false,
+  "generatedAt": "2026-12-14T09:45:24.176Z",
+  "performanceGeneratedAt": "2026-12-14T09:45:21.180Z",
+  "breached": true,
   "selfTest": false,
   "limits": {
     "commits": 20,
     "files": 40
   },
   "totals": {
-    "windows": 0,
-    "commits": 0,
-    "files": 0,
-    "siteFiles": 0,
-    "monitoringFiles": 0
+    "windows": 1,
+    "commits": 1593,
+    "files": 141,
+    "siteFiles": 100,
+    "monitoringFiles": 41
   },
-  "windows": []
+  "windows": [
+    {
+      "kind": "retry",
+      "label": "全監査の再試行率",
+      "source": "health",
+      "baseTimestamp": "2026-07-22T22:33:19.385Z",
+      "headTimestamp": "2026-12-14T09:43:44.493Z",
+      "baseReportCommit": "80340a73b9c8f238d3885fc51cbf13349ab018d6",
+      "headReportCommit": "ba8d4fd918eae4b23837fb37471a4166992c3fd2",
+      "baseCommit": "032a2dca359f515633ee3a37e12bd7d2e6659f9b",
+      "headCommit": "2b1fe5dce17b473c45c5959b6bdda4b8adf79308",
+      "commitCount": 1593,
+      "commits": [
+        {
+          "sha": "672fc095a310fb44a4b7aa132d38263a0c39619d",
+          "date": "2026-12-11T11:06:45Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public reading and site health audit"
+        },
+        {
+          "sha": "6057a91a1ff0886ea3550b4a5c4ea6a47d7bae73",
+          "date": "2026-12-11T11:07:19Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "fad980a22b8c48e9d7c6ac8ab6fbec8bcf9b9704",
+          "date": "2026-12-11T11:33:05Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public offline PWA browser audit"
+        },
+        {
+          "sha": "da26f41ae761bce43322ebb7c85e1afb10336663",
+          "date": "2026-12-11T11:33:35Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "3699115b4f1656f930147c472f4df38af72c57ac",
+          "date": "2026-12-11T11:39:50Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "885643ce653fc2a64207e5f106ee4852d1634512",
+          "date": "2026-12-12T09:31:16Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record production live site audit"
+        },
+        {
+          "sha": "dddc375d30cb82c06f2f9866e75202fe20f6ee2e",
+          "date": "2026-12-12T11:25:50Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public reading and site health audit"
+        },
+        {
+          "sha": "509fd6fd9260ccba60943f294736f49ff66484fb",
+          "date": "2026-12-12T11:26:20Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "e1e9cd0e6cd1512bf4fe13e2902858ab1b2b546a",
+          "date": "2026-12-12T11:44:41Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public offline PWA browser audit"
+        },
+        {
+          "sha": "d93c2d55e1dbd3d838fe57411f2999613c1e6a48",
+          "date": "2026-12-12T11:45:09Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "1d2668abb79e21ff63475b3d272fcd5f671c75b0",
+          "date": "2026-12-12T11:54:54Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "bde39c61b4849fe9a542b68552e54bad02f8abfd",
+          "date": "2026-12-13T07:32:36Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record production live site audit"
+        },
+        {
+          "sha": "e2d1e9676a3d50ec34243526bb1d3bbce957fd98",
+          "date": "2026-12-13T09:21:22Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public reading and site health audit"
+        },
+        {
+          "sha": "9ca1fc7edf7682fda8e32251561538a16c5363d9",
+          "date": "2026-12-13T09:21:43Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "60895372f880819c027534ea90e0aa7f3471cb8e",
+          "date": "2026-12-13T09:21:56Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "95926c0c1915cf836e12b080dfbe430b98bc2146",
+          "date": "2026-12-13T09:30:02Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public offline PWA browser audit"
+        },
+        {
+          "sha": "a76aa0413a08d45b70beb046dd6b25e29bb10f1d",
+          "date": "2026-12-13T09:30:19Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "223c79e1cfed3ad52d6f6ccf7d9aa8c82e7747ed",
+          "date": "2026-12-13T09:30:36Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "0733774908d319bdc1003916445a0bb357c5cda5",
+          "date": "2026-12-13T09:43:31Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "2b1fe5dce17b473c45c5959b6bdda4b8adf79308",
+          "date": "2026-12-14T07:50:24Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record production live site audit"
+        }
+      ],
+      "commitsTruncated": true,
+      "fileCount": 141,
+      "files": [
+        {
+          "status": "A",
+          "file": ".github/workflows/home-personalization-public-browser-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/offline-public-browser-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/public-audit-incident-audit.yml",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/public-audit-incident.yml",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/public-audit-weekly-summary.yml",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/public-monitoring-summary.yml",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": ".github/workflows/public-site-health-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": ".github/workflows/reading-backup-browser-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": ".github/workflows/reading-log-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": ".github/workflows/reading-public-browser-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": ".github/workflows/series-work-cards-audit.yml",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": "data/accessibility-contrast.css",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "data/archive-tools.js",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "data/home-personalization.js",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "data/reading-status.css",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "data/series-archive-tools.js",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "data/series-work-cards.css",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": "data/status.css",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": "data/status.js",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "index.html",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "package.json",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "playwright.config.mjs",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": "playwright.offline.config.mjs",
+          "monitoring": false
+        },
+        {
+          "status": "M",
+          "file": "reading-log.html",
+          "monitoring": false
+        },
+        {
+          "status": "A",
+          "file": "reports/accessibility-contrast-assets-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/discovery-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/home-personalization-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": "reports/home-personalization-public-browser-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-home-personalization-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-offline-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-reader-experience-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-reading-backup-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-reading-log-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-reading-status-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-saved-stories-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-series-pages-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-series-work-cards-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "M",
+          "file": "reports/live-site-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": "reports/offline-public-browser-audit.md",
+          "monitoring": true
+        },
+        {
+          "status": "A",
+          "file": "reports/offline-public-browser-workflow-audit.md",
+          "monitoring": true
+        }
+      ],
+      "filesTruncated": true,
+      "siteFileCount": 100,
+      "monitoringFileCount": 41,
+      "retryRate": 0.35,
+      "retryRuns": 7,
+      "totalRuns": 20
+    }
+  ]
 }

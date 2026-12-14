@@ -1,61 +1,63 @@
 {
   "schema": "kyokai-public-audit-performance-v1",
-  "generatedAt": "2026-12-07T02:56:35.867Z",
-  "periodStart": "2026-11-30T02:56:35.867Z",
-  "periodEnd": "2026-12-07T02:56:35.867Z",
+  "generatedAt": "2026-12-14T09:45:21.180Z",
+  "periodStart": "2026-12-07T09:45:21.180Z",
+  "periodEnd": "2026-12-14T09:45:21.180Z",
   "periodDays": 7,
   "thresholds": {
     "durationRatio": 1.5,
     "retryRate": 0.25
   },
   "totals": {
-    "runs": 26,
-    "retryRuns": 5,
-    "retries": 14,
-    "retryRate": 0.1923,
-    "retryDegraded": false
+    "runs": 20,
+    "retryRuns": 7,
+    "retries": 28,
+    "retryRate": 0.35,
+    "retryDegraded": true
   },
   "sources": [
     {
       "key": "reading",
       "label": "読書機能",
       "runs": 7,
-      "latestTimestamp": "2026-12-07T02:47:39.471Z",
-      "latestCommit": "cd571032eeacb44fc8158832e511f2a080af02fa",
-      "latestDuration": 116.6,
-      "medianDuration": 80.3,
-      "durationRatio": 1.4521,
+      "latestTimestamp": "2026-12-14T09:39:54.835Z",
+      "latestCommit": "ba8d4fd918eae4b23837fb37471a4166992c3fd2",
+      "latestDuration": 138.3,
+      "medianDuration": 138.3,
+      "durationRatio": 1,
       "durationDegraded": false,
-      "retryRuns": 3,
-      "retryRate": 0.4286
+      "retryRuns": 7,
+      "retryRate": 1
     },
     {
       "key": "health",
       "label": "アクセシビリティ・実行時品質",
-      "runs": 8,
-      "latestTimestamp": "2026-12-07T02:51:24.653Z",
-      "latestCommit": "cd571032eeacb44fc8158832e511f2a080af02fa",
-      "latestDuration": 224.4,
-      "medianDuration": 247.5,
-      "durationRatio": 0.9067,
+      "runs": 7,
+      "latestTimestamp": "2026-12-14T09:43:44.493Z",
+      "latestCommit": "ba8d4fd918eae4b23837fb37471a4166992c3fd2",
+      "latestDuration": 228.9,
+      "medianDuration": 229.1,
+      "durationRatio": 0.9991,
       "durationDegraded": false,
-      "retryRuns": 2,
-      "retryRate": 0.25
+      "retryRuns": 0,
+      "retryRate": 0
     },
     {
       "key": "offline",
       "label": "オフライン・PWA",
-      "runs": 11,
-      "latestTimestamp": "2026-12-06T03:02:20.264Z",
-      "latestCommit": "b45d5698606c64ebe42ed2ed5c763c2318acd102",
-      "latestDuration": 20,
-      "medianDuration": 16,
-      "durationRatio": 1.25,
+      "runs": 6,
+      "latestTimestamp": "2026-12-13T09:30:01.377Z",
+      "latestCommit": "95926c0c1915cf836e12b080dfbe430b98bc2146",
+      "latestDuration": 20.7,
+      "medianDuration": 16.1,
+      "durationRatio": 1.2857,
       "durationDegraded": false,
       "retryRuns": 0,
       "retryRate": 0
     }
   ],
-  "breached": false,
-  "reasons": []
+  "breached": true,
+  "reasons": [
+    "全監査: 再試行発生率35.0%が基準25.0%以上です"
+  ]
 }
