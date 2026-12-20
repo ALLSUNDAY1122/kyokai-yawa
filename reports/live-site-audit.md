@@ -1,14 +1,14 @@
 # 境界夜話 本番配信監査
 
-- 実行日時: 2026-12-19T21:15:27.398Z
+- 実行日時: 2026-12-20T21:35:06.985Z
 - HTML確認: 49ページ
 - 公開資産確認: 38件
 - アイコン・manifest本番確認: 5件
 - エラー: 0
 - 警告: 0
-- 応答時間中央値: 44ms
-- 応答時間p95: 83ms
-- 最大応答時間: 297ms
+- 応答時間中央値: 93ms
+- 応答時間p95: 137ms
+- 最大応答時間: 232ms
 
 ## エラー
 
@@ -22,93 +22,93 @@
 
 | 対象 | HTTP | Content-Type | Cache-Control | ETag | Last-Modified | Encoding | 応答 |
 |---|---:|---|---|---|---|---|---:|
-| TOP | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-1efec" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 297ms |
-| MKB-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-472f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 64ms |
-| MKB-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4465" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 60ms |
-| MKB-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4203" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 36ms |
-| MKB-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-439c" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 152ms |
-| MKB-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4288" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 94ms |
-| MKB-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-45c3" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 47ms |
-| MKB-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-38fa" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 58ms |
-| MKB-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-3c4d" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 35ms |
-| MKB-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-3d88" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 33ms |
-| MKB-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-3b2f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 83ms |
-| MKB-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-39f5" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 44ms |
-| MKB-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-3a60" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 66ms |
-| KRS-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-50db" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 62ms |
-| KRS-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5daf" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 50ms |
-| KRS-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5dae" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| KRS-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-625d" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 36ms |
-| KRS-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4dc6" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 49ms |
-| KRS-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-567b" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 46ms |
-| KRS-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4b68" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 42ms |
-| KRS-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-47c8" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 32ms |
-| KRS-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5004" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 47ms |
-| KRS-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5232" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| KRS-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-38cb" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 37ms |
-| KRS-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4fb8" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 53ms |
-| SKK-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4e66" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 34ms |
-| SKK-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5f02" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| SKK-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-51a3" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 81ms |
-| SKK-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5019" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 43ms |
-| SKK-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-51b1" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 34ms |
-| SKK-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4fee" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 31ms |
-| SKK-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-53c2" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 39ms |
-| SKK-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-50bf" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 58ms |
-| SKK-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-53b6" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 50ms |
-| SKK-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5f86" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 57ms |
-| SKK-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-50bc" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| SKK-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-586a" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 47ms |
-| KKS-S1E01 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-6174" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| KKS-S1E02 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-602b" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| KKS-S1E03 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-5a65" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 54ms |
-| KKS-S1E04 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-58e4" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 58ms |
-| KKS-S1E05 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-6877" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 45ms |
-| KKS-S1E06 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-6a98" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 32ms |
-| KKS-S1E07 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4975" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 40ms |
-| KKS-S1E08 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-525f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 53ms |
-| KKS-S1E09 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-42a2" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 52ms |
-| KKS-S1E10 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4171" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| KKS-S1E11 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-4058" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 67ms |
-| KKS-S1E12 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-47d9" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 36ms |
-| assets/app-icon-192.png | 200 | image/png | max-age=600 | "6b25de08-d3d" | Sat, 19 Dec 2026 01:29:44 GMT | - | 39ms |
-| assets/app-icon-512.png | 200 | image/png | max-age=600 | "6b25de08-238f" | Sat, 19 Dec 2026 01:29:44 GMT | - | 44ms |
-| assets/app-icon.svg | 200 | image/svg+xml | max-age=600 | W/"6b25de08-38c" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 41ms |
-| assets/apple-touch-icon.png | 200 | image/png | max-age=600 | "6b25de08-c96" | Sat, 19 Dec 2026 01:29:44 GMT | - | 55ms |
-| assets/social-card.png | 200 | image/png | max-age=600 | "6b25de08-f422" | Sat, 19 Dec 2026 01:29:44 GMT | - | 43ms |
-| data/archive-tools.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-361f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 47ms |
-| data/entry-guide.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-97f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 42ms |
-| data/home-personalization.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-8ce" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 78ms |
-| data/home-personalization.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-27c3" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 57ms |
-| data/reader-tools.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-bd9" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 48ms |
-| data/reader-tools.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-1847" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 53ms |
-| data/reading-paths.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-a11" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 55ms |
-| data/reading-status.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-dba" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 51ms |
-| data/reading-status.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-2634" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 43ms |
-| data/related-stories.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-843" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 42ms |
-| data/saved-stories.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-4c4" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 64ms |
-| data/saved-stories.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-135f" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 42ms |
-| data/series-links.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-50e" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| data/story-nav.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-ad1" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 63ms |
-| data/story-overview.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-b6b" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 46ms |
-| data/story-style-2ba104e3db77.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-ccc" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 43ms |
-| data/story-style-75fc2972955b.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-c57" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 33ms |
-| data/story-style-7a1c1c9dc9d5.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-c4a" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 33ms |
-| data/story-style-bd1b211af438.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-c53" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 39ms |
-| data/story-style-bf1f39524cf2.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-cd6" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 47ms |
-| data/sw-register.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-405" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 34ms |
-| data/work-cards.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b25de08-a29" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 37ms |
-| data/works.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b25de08-3cc3" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 98ms |
-| feed.xml | 200 | application/xml | max-age=600 | W/"6b25de08-68d0" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 51ms |
-| manifest.webmanifest | 200 | application/manifest+json; charset=utf-8 | max-age=600 | W/"6b25de08-2da" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 35ms |
-| reading-log.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-1b7e" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 41ms |
-| robots.txt | 200 | text/plain; charset=utf-8 | max-age=600 | "6b25de08-59" | Sat, 19 Dec 2026 01:29:44 GMT | - | 35ms |
-| series/kansoku.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-743e" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 40ms |
-| series/kurose.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-7297" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 39ms |
-| series/makabe.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-720d" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 59ms |
-| series/sakaki.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-71b3" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 58ms |
-| sitemap.xml | 200 | application/xml | max-age=600 | W/"6b25de08-1d1e" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 38ms |
-| status.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b25de08-f9c" | Sat, 19 Dec 2026 01:29:44 GMT | gzip | 39ms |
+| TOP | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-1efec" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 194ms |
+| MKB-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-472f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 135ms |
+| MKB-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4465" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 102ms |
+| MKB-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4203" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 232ms |
+| MKB-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-439c" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 111ms |
+| MKB-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4288" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 121ms |
+| MKB-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-45c3" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 96ms |
+| MKB-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-38fa" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 107ms |
+| MKB-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-3c4d" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 104ms |
+| MKB-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-3d88" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 126ms |
+| MKB-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-3b2f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 89ms |
+| MKB-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-39f5" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 91ms |
+| MKB-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-3a60" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 94ms |
+| KRS-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-50db" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 90ms |
+| KRS-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5daf" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 92ms |
+| KRS-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5dae" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 92ms |
+| KRS-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-625d" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 116ms |
+| KRS-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4dc6" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 92ms |
+| KRS-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-567b" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 84ms |
+| KRS-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4b68" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 109ms |
+| KRS-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-47c8" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 90ms |
+| KRS-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5004" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 94ms |
+| KRS-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5232" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 105ms |
+| KRS-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-38cb" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 90ms |
+| KRS-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4fb8" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 96ms |
+| SKK-001 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4e66" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 137ms |
+| SKK-002 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5f02" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 95ms |
+| SKK-003 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-51a3" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 128ms |
+| SKK-004 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5019" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 97ms |
+| SKK-005 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-51b1" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
+| SKK-006 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4fee" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 101ms |
+| SKK-007 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-53c2" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 81ms |
+| SKK-008 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-50bf" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 84ms |
+| SKK-009 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-53b6" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
+| SKK-010 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5f86" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 105ms |
+| SKK-011 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-50bc" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 97ms |
+| SKK-012 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-586a" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 85ms |
+| KKS-S1E01 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-6174" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 86ms |
+| KKS-S1E02 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-602b" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 91ms |
+| KKS-S1E03 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-5a65" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 99ms |
+| KKS-S1E04 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-58e4" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
+| KKS-S1E05 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-6877" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 108ms |
+| KKS-S1E06 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-6a98" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 83ms |
+| KKS-S1E07 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4975" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 98ms |
+| KKS-S1E08 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-525f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 96ms |
+| KKS-S1E09 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-42a2" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 84ms |
+| KKS-S1E10 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4171" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 82ms |
+| KKS-S1E11 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-4058" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 84ms |
+| KKS-S1E12 | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-47d9" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 94ms |
+| assets/app-icon-192.png | 200 | image/png | max-age=600 | "6b272c77-d3d" | Sun, 20 Dec 2026 01:16:39 GMT | - | 102ms |
+| assets/app-icon-512.png | 200 | image/png | max-age=600 | "6b272c77-238f" | Sun, 20 Dec 2026 01:16:39 GMT | - | 103ms |
+| assets/app-icon.svg | 200 | image/svg+xml | max-age=600 | W/"6b272c77-38c" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 95ms |
+| assets/apple-touch-icon.png | 200 | image/png | max-age=600 | "6b272c77-c96" | Sun, 20 Dec 2026 01:16:39 GMT | - | 104ms |
+| assets/social-card.png | 200 | image/png | max-age=600 | "6b272c77-f422" | Sun, 20 Dec 2026 01:16:39 GMT | - | 102ms |
+| data/archive-tools.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-361f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 87ms |
+| data/entry-guide.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-97f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 90ms |
+| data/home-personalization.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-8ce" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 90ms |
+| data/home-personalization.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-27c3" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 94ms |
+| data/reader-tools.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-bd9" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 91ms |
+| data/reader-tools.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-1847" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 96ms |
+| data/reading-paths.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-a11" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 82ms |
+| data/reading-status.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-dba" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 91ms |
+| data/reading-status.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-2634" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 91ms |
+| data/related-stories.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-843" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 87ms |
+| data/saved-stories.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-4c4" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 88ms |
+| data/saved-stories.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-135f" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 86ms |
+| data/series-links.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-50e" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 95ms |
+| data/story-nav.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-ad1" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 87ms |
+| data/story-overview.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-b6b" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 85ms |
+| data/story-style-2ba104e3db77.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-ccc" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 97ms |
+| data/story-style-75fc2972955b.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-c57" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 190ms |
+| data/story-style-7a1c1c9dc9d5.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-c4a" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 86ms |
+| data/story-style-bd1b211af438.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-c53" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 92ms |
+| data/story-style-bf1f39524cf2.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-cd6" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 223ms |
+| data/sw-register.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-405" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 87ms |
+| data/work-cards.css | 200 | text/css; charset=utf-8 | max-age=600 | W/"6b272c77-a29" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 81ms |
+| data/works.js | 200 | application/javascript; charset=utf-8 | max-age=600 | W/"6b272c77-3cc3" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 89ms |
+| feed.xml | 200 | application/xml | max-age=600 | W/"6b272c77-68d0" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 87ms |
+| manifest.webmanifest | 200 | application/manifest+json; charset=utf-8 | max-age=600 | W/"6b272c77-2da" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 85ms |
+| reading-log.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-1b7e" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 86ms |
+| robots.txt | 200 | text/plain; charset=utf-8 | max-age=600 | "6b272c77-59" | Sun, 20 Dec 2026 01:16:39 GMT | - | 99ms |
+| series/kansoku.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-743e" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
+| series/kurose.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-7297" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 89ms |
+| series/makabe.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-720d" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 131ms |
+| series/sakaki.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-71b3" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
+| sitemap.xml | 200 | application/xml | max-age=600 | W/"6b272c77-1d1e" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 104ms |
+| status.html | 200 | text/html; charset=utf-8 | max-age=600 | W/"6b272c77-f9c" | Sun, 20 Dec 2026 01:16:39 GMT | gzip | 93ms |
 
 ## 集計
 
