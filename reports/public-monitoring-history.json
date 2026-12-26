@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:36:27.290Z",
+  "updatedAt": "2026-12-26T02:06:16.966Z",
   "entries": [
+    {
+      "kind": "incident-config",
+      "label": "障害Issue通知設定",
+      "source": "public-audit-incident-workflow-audit.md",
+      "executedAt": "2026-12-26T02:06:16.965Z",
+      "status": "passed",
+      "passed": null,
+      "failed": 0,
+      "skipped": null,
+      "warnings": 0,
+      "durationSeconds": null
+    },
+    {
+      "kind": "offline",
+      "label": "オフライン・PWA",
+      "source": "offline-public-browser-audit.md",
+      "executedAt": "2026-12-26T02:05:35.024Z",
+      "status": "passed",
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 0,
+      "durationSeconds": 21.4
+    },
     {
       "kind": "incident-config",
       "label": "障害Issue通知設定",
@@ -619,18 +643,6 @@
       "label": "障害Issue通知設定",
       "source": "public-audit-incident-workflow-audit.md",
       "executedAt": "2026-12-18T01:18:07.220Z",
-      "status": "passed",
-      "passed": null,
-      "failed": 0,
-      "skipped": null,
-      "warnings": 0,
-      "durationSeconds": null
-    },
-    {
-      "kind": "incident-config",
-      "label": "障害Issue通知設定",
-      "source": "public-audit-incident-workflow-audit.md",
-      "executedAt": "2026-12-18T01:17:55.000Z",
       "status": "passed",
       "passed": null,
       "failed": 0,
@@ -1357,18 +1369,6 @@
       "skipped": 2,
       "warnings": 0,
       "durationSeconds": 72.5
-    },
-    {
-      "kind": "offline",
-      "label": "オフライン・PWA",
-      "source": "offline-public-browser-audit.md",
-      "executedAt": "2026-11-29T02:54:10.169Z",
-      "status": "passed",
-      "passed": 10,
-      "failed": 0,
-      "skipped": 0,
-      "warnings": 0,
-      "durationSeconds": 21.9
     },
     {
       "kind": "site-health",
