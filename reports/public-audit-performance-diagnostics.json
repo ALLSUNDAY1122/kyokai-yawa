@@ -1,7 +1,7 @@
 {
   "schema": "kyokai-public-audit-performance-diagnostics-v1",
-  "generatedAt": "2026-12-21T00:50:50.614Z",
-  "performanceGeneratedAt": "2026-12-21T00:50:45.964Z",
+  "generatedAt": "2026-12-28T01:49:41.440Z",
+  "performanceGeneratedAt": "2026-12-28T01:49:38.335Z",
   "breached": true,
   "selfTest": false,
   "limits": {
@@ -10,7 +10,7 @@
   },
   "totals": {
     "windows": 1,
-    "commits": 1643,
+    "commits": 1691,
     "files": 141,
     "siteFiles": 100,
     "monitoringFiles": 41
@@ -21,130 +21,130 @@
       "label": "全監査の再試行率",
       "source": "health",
       "baseTimestamp": "2026-07-22T22:33:19.385Z",
-      "headTimestamp": "2026-12-21T00:42:31.347Z",
+      "headTimestamp": "2026-12-28T01:35:55.036Z",
       "baseReportCommit": "80340a73b9c8f238d3885fc51cbf13349ab018d6",
-      "headReportCommit": "921cab1790b8b15c78819fbd02102974af619625",
+      "headReportCommit": "d6ae8f8004902779a67f48a64b0b9505f0208c4e",
       "baseCommit": "032a2dca359f515633ee3a37e12bd7d2e6659f9b",
-      "headCommit": "63bb7d0faf90ea3901b96ab93e9ed2687d2c12af",
-      "commitCount": 1643,
+      "headCommit": "b2db8688cba5a397184e599b09e230a8e68219af",
+      "commitCount": 1691,
       "commits": [
         {
-          "sha": "a30a31266b8d66f89ef6c6526492a250357b75c5",
-          "date": "2026-12-18T01:01:01Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: update public monitoring summary"
-        },
-        {
-          "sha": "e91ac0f69c919401a9f51abb0754932bf13dfd53",
-          "date": "2026-12-18T01:01:23Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: update public monitoring summary"
-        },
-        {
-          "sha": "9ec404fe06d5a8f8fca7f4570aef2f5d35ab0df3",
-          "date": "2026-12-18T01:17:33Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: record public offline PWA browser audit"
-        },
-        {
-          "sha": "d1e6d35657f3ef5c57e6b8fa6543e4d25cb83cc3",
-          "date": "2026-12-18T01:17:55Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: update public monitoring summary"
-        },
-        {
-          "sha": "6cba2a2814b83d00bfd599f8e0ae764094e39381",
-          "date": "2026-12-18T01:18:07Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: update public monitoring summary"
-        },
-        {
-          "sha": "05a4854f422a4127b15a9735942f173840680a7f",
-          "date": "2026-12-18T01:37:31Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: update public monitoring summary"
-        },
-        {
-          "sha": "019ea9c91741d7a4bf5a12bbfd739f9cc9652b7b",
-          "date": "2026-12-18T21:57:33Z",
-          "author": "github-actions[bot]",
-          "subject": "chore: record production live site audit"
-        },
-        {
-          "sha": "731731f0edccfc649ece118753b6677ed519e34a",
-          "date": "2026-12-19T00:54:29Z",
+          "sha": "fc2a0f68bfbcdbdfda009b3284d346ef0665e1d1",
+          "date": "2026-12-25T01:41:12Z",
           "author": "github-actions[bot]",
           "subject": "chore: record public reading and site health audit"
         },
         {
-          "sha": "0cff8e151b605ff570bb2be954983c541d5faac2",
-          "date": "2026-12-19T00:55:20Z",
+          "sha": "0eaf16aea8eeffb820844002c16905044b0c13eb",
+          "date": "2026-12-25T01:41:51Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "7d810ee77ad81bc414e7e760aa87d45462e9d0f5",
-          "date": "2026-12-19T01:04:05Z",
+          "sha": "3caa25bc39a49276e59f0ee0428c81fada7541f6",
+          "date": "2026-12-25T02:14:17Z",
           "author": "github-actions[bot]",
           "subject": "chore: record public offline PWA browser audit"
         },
         {
-          "sha": "f7849cbc15dfb84d0459bc08fb0fef638f8a6c5e",
-          "date": "2026-12-19T01:04:45Z",
+          "sha": "8ccc195daeed2d34110a9e9595daad19a7a92764",
+          "date": "2026-12-25T02:14:54Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "05bcb3f9761c3c15b8d9bb546c61f79cc694ae90",
-          "date": "2026-12-19T01:29:05Z",
+          "sha": "21710921b9d9a14dd3544e72b5733374bcc35998",
+          "date": "2026-12-25T02:41:52Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "d28ee115bcaf6a5aac5ef90fecc659a9efec9660",
-          "date": "2026-12-19T21:15:29Z",
+          "sha": "50cdf14a28cc3a5f420f4e74e3e7dc498f7699b4",
+          "date": "2026-12-25T22:52:14Z",
           "author": "github-actions[bot]",
           "subject": "chore: record production live site audit"
         },
         {
-          "sha": "c423871620d5eaa3a0a3d5aaab24792a68afaf4c",
-          "date": "2026-12-20T00:04:13Z",
+          "sha": "52e1e257f38703ab5b094eb7876ab94c41587ef4",
+          "date": "2026-12-26T01:35:35Z",
           "author": "github-actions[bot]",
           "subject": "chore: record public reading and site health audit"
         },
         {
-          "sha": "4ea60ea6de525a9b3e041e6ca8fd282c438c8d13",
-          "date": "2026-12-20T00:05:11Z",
+          "sha": "de8c30530f083d262b69e6302aa7ce2e13971acd",
+          "date": "2026-12-26T01:35:59Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "8b895eaab1f33bc7a4f77d7347298109451e33d8",
-          "date": "2026-12-20T00:34:33Z",
+          "sha": "b4c1473bf36ff9de13d90abbfc13592f5757e882",
+          "date": "2026-12-26T01:36:27Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "6cedf61962a016cca6812b843918c7969b1ef28d",
+          "date": "2026-12-26T02:05:36Z",
           "author": "github-actions[bot]",
           "subject": "chore: record public offline PWA browser audit"
         },
         {
-          "sha": "c9526166a46cebec0d230710688a04c56a60e007",
-          "date": "2026-12-20T00:34:52Z",
+          "sha": "99953bbd5062d11d3ab53b7bac21431c10e8bdba",
+          "date": "2026-12-26T02:06:17Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "5bc65146db395e53f38959657c08f0caea603f6f",
-          "date": "2026-12-20T00:35:16Z",
+          "sha": "57f79728a5d1e50296c5e6a7a72d298625eaa6f5",
+          "date": "2026-12-26T02:29:27Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "bdbd5c401dc0550f02270e0a829d23c2bc9a1508",
-          "date": "2026-12-20T01:15:59Z",
+          "sha": "0acd643e798ee8ae26267cb6a9cd5ca5eecfc482",
+          "date": "2026-12-26T21:47:38Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record production live site audit"
+        },
+        {
+          "sha": "c87623634c51be3a56a987aec0cdbe1aa024445c",
+          "date": "2026-12-27T01:05:06Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public reading and site health audit"
+        },
+        {
+          "sha": "7a4c310ce7606f7cac54ece9738d3b62ec115dc1",
+          "date": "2026-12-27T01:05:59Z",
           "author": "github-actions[bot]",
           "subject": "chore: update public monitoring summary"
         },
         {
-          "sha": "63bb7d0faf90ea3901b96ab93e9ed2687d2c12af",
-          "date": "2026-12-20T21:35:10Z",
+          "sha": "1cf192e9c25bca359698ef8e1d841154bb1a7744",
+          "date": "2026-12-27T01:16:46Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: record public offline PWA browser audit"
+        },
+        {
+          "sha": "d0914181241b30c61d79828376c169a7f6b7cdfc",
+          "date": "2026-12-27T01:17:06Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "a7e22a170250c5ded9f64892385fc42d30daf641",
+          "date": "2026-12-27T01:17:50Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "b52d98ccca8d74c794a289e8bab673368b285282",
+          "date": "2026-12-27T01:45:55Z",
+          "author": "github-actions[bot]",
+          "subject": "chore: update public monitoring summary"
+        },
+        {
+          "sha": "b2db8688cba5a397184e599b09e230a8e68219af",
+          "date": "2026-12-27T22:14:36Z",
           "author": "github-actions[bot]",
           "subject": "chore: record production live site audit"
         }
@@ -356,9 +356,9 @@
       "filesTruncated": true,
       "siteFileCount": 100,
       "monitoringFileCount": 41,
-      "retryRate": 0.3478,
+      "retryRate": 0.4,
       "retryRuns": 8,
-      "totalRuns": 23
+      "totalRuns": 20
     }
   ]
 }
